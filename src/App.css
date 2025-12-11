@@ -1,38 +1,82 @@
-.App {
-  text-align: center;
-}
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+body {
+  background-color: #ffdd57ff;
+  font-family: sans-serif;
   display: flex;
-  flex-direction: column;
-  align-items: center;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+}
+
+.App {
+  background: white;
+  width: 400px;
+  border-radius: 20px;
+  padding: 40px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  padding: 15px;
+  border: 2px solid #eee;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+li:hover {
+  background-color: #f0f0f0;
+  border-color: #ccc;
+}
+
+.btn-again {
+  background-color: #ffcc00;
+  border: 1px solid #e6b800;
+  border-radius: 5px;
+  padding: 10px 20px;
+  cursor: pointer;
+  font-size: 16px;
+  width: 100%;
+}
+
+.btn-again:hover {
+  background-color: #e6b800;
+}
+
+.progress {
+  height: 10px;
+  border-radius: 30px;
+  background-color: #e0e0e0;
+  margin-bottom: 25px;
+  overflow: hidden;
+}
+
+.progress__inner {
+  height: 100%;
+  background-color: #2ecc71;
+  border-radius: 30px;
+  transition: width 0.3s ease-in-out;
+}
+
+.correct {
+  background-color: #2ecc71 !important;
   color: white;
+  border-color: #27ae60;
 }
 
-.App-link {
-  color: #61dafb;
-}
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.wrong {
+  background-color: #e74c3c !important;
+  color: white;
+  border-color: #c0392b;
 }
